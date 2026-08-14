@@ -3,11 +3,6 @@
 A peer learning platform for students: ask the questions you are stuck on, get worked
 solutions from classmates who already cracked them, and find a study buddy.
 
-Built as the **website unit** of a digital campaign proposal for XCAT1203
-(Introduction to Multimedia), UOW Malaysia — the campaign promotes a short film series
-about students who start a free tutoring channel and end up with an official school
-Peer Learning Program.
-
 ## Running it
 
 No build step, no backend. Either open `index.html` directly, or serve the folder:
