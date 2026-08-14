@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ask a question — PeerUp</title>
+    <link rel="icon" href="assets/logo.webp" type="image/webp" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+
+  <body data-page="ask">
+    <div class="app">
+      <header class="header">
+        <a class="logo" href="index.html" aria-label="PeerUp home">
+          <img src="assets/logo.webp" alt="" width="52" height="52" />
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="feed.html">Questions</a>
+          <a class="nav-link" href="buddies.html">Buddies</a>
+          <a class="nav-link is-active" href="ask.html">Ask</a>
+        </nav>
+        <a class="sign-in" href="#" data-signin>Sign in</a>
+        <button
+          class="burger"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <div class="menu-overlay" hidden></div>
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav aria-label="Mobile">
+          <a class="m-link" href="index.html" style="--i: 0">Home</a>
+          <a class="m-link" href="feed.html" style="--i: 1">Questions</a>
+          <a class="m-link" href="buddies.html" style="--i: 2">Buddies</a>
+          <a class="m-link is-active" href="ask.html" style="--i: 3">Ask</a>
+          <a class="m-sign-in" href="#" data-signin style="--i: 4">Sign in</a>
+        </nav>
+      </div>
+
+      <main class="app-main">
+        <div class="page-head">
+          <h1 class="page-title">Ask</h1>
+          <p class="page-sub">
+            No question is too small. Somebody in this school was stuck on the exact
+            same thing last term.
+          </p>
+        </div>
+
+        <div class="card" style="padding: clamp(20px, 3vw, 28px)">
+          <div class="form">
+            <div class="form-row">
+              <label for="ask-title">What are you stuck on?</label>
+              <input
+                class="field"
+                id="ask-title"
+                type="text"
+                maxlength="140"
+                placeholder="e.g. Why does my quadratic give two answers when only one works?"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="ask-subject">Subject</label>
+              <select class="select" id="ask-subject"></select>
+            </div>
+
+            <div class="form-row">
+              <label for="ask-body">Give the details</label>
+              <textarea
+                class="textarea"
+                id="ask-body"
+                placeholder="Show what you tried and where it broke. The more specific you are, the faster someone can help."
+              ></textarea>
+              <p class="hint">
+                Include the actual question, your working so far, and the exact step
+                that stopped making sense.
+              </p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" id="ask-submit" type="button">
+                Post question
+              </button>
+              <a class="btn btn-ghost" href="feed.html">Cancel</a>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <div class="modal-back" id="signin-modal" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-label="Sign in">
+        <h2>Sign in to PeerUp</h2>
+        <p data-reason></p>
+        <input type="text" placeholder="Your name" aria-label="Your name" />
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+          <button class="btn btn-primary" type="button" data-confirm>Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
